@@ -1,0 +1,5 @@
+KPI,Python_SQL_Value,PowerBI_DAX_Value,Variance,Status (<=0.5%)
+Total Credit Exposure (NT$),"NT$ 1,537,381,257.00","NT$ 1,537,381,257.00",0.00%,PASS
+Overall Default Rate (%),22.12%,22.12%,0.00%,PASS
+ML-Flagged High-Risk Accounts (PD >= 70%),865,865,0.00%,PASS
+"Potential Capital at Risk (NT$, LGD=75%)","NT$ 17,388,299.51","NT$ 17,388,299.51",0.00%,PASS
