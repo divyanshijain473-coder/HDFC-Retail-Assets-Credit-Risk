@@ -1,0 +1,34 @@
+age_group,education_label,marriage_label,customers,defaults,default_rate_pct
+21-25,2-University,1-Married,308,100,32.47
+56+,2-University,1-Married,217,68,31.34
+21-25,3-High School,2-Single,329,94,28.57
+46-55,3-High School,1-Married,873,248,28.41
+56+,1-Graduate School,1-Married,176,50,28.41
+21-25,3-High School,1-Married,81,23,28.4
+26-35,3-High School,1-Married,543,153,28.18
+46-55,3-High School,3-Others,54,15,27.78
+21-25,2-University,2-Single,1956,541,27.66
+46-55,2-University,1-Married,1173,319,27.2
+36-45,3-High School,2-Single,449,113,25.17
+56+,3-High School,1-Married,259,65,25.1
+36-45,3-High School,1-Married,1105,265,23.98
+46-55,2-University,2-Single,362,85,23.48
+21-25,1-Graduate School,2-Single,1081,252,23.31
+56+,2-University,2-Single,52,12,23.08
+26-35,2-University,1-Married,2357,543,23.04
+36-45,2-University,1-Married,2787,636,22.82
+56+,3-High School,2-Single,71,16,22.54
+36-45,2-University,2-Single,1192,266,22.32
+26-35,3-High School,2-Single,731,159,21.75
+36-45,2-University,3-Others,69,15,21.74
+46-55,1-Graduate School,1-Married,700,150,21.43
+46-55,3-High School,2-Single,329,70,21.28
+26-35,2-University,2-Single,3458,715,20.68
+46-55,1-Graduate School,2-Single,194,39,20.1
+26-35,1-Graduate School,1-Married,1001,201,20.08
+36-45,1-Graduate School,2-Single,917,184,20.07
+36-45,1-Graduate School,1-Married,1804,357,19.79
+26-35,1-Graduate School,2-Single,4585,772,16.84
+36-45,4-Others,1-Married,88,11,12.5
+26-35,4-Others,2-Single,107,6,5.61
+26-35,4-Others,1-Married,79,1,1.27
