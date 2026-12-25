@@ -1,0 +1,15 @@
+# Data & Databases
+data/raw/*
+!data/raw/checksum.txt
+*.db
+*.sqlite
+
+# Environment & Secrets
+.env
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Models
+models/*.joblib
